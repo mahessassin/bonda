@@ -471,8 +471,6 @@ rep('/* Paribasan */', '/* Kepala bagian kata Gorontalo */')
 sisa = re.findall('[ꦀ-꧟]+', s)
 assert not sisa, ('masih ada aksara Jawa', sisa[:10])
 import motif
-rep('h3 small{margin-left:auto;font:400 13px var(--sans);color:var(--soft)}',
-    'h3 small{margin-left:auto;font:400 13px var(--sans);color:var(--soft)}\nh3 .aks{flex-shrink:0}\n@media (max-width:640px){h3:has(small){flex-wrap:wrap;row-gap:4px}h3 small{flex-basis:100%;margin-left:0}}')
 s = motif.pasang(s, 'bonda', '#1f1a1d')
 rep('.lead{', '.lead a{color:var(--aksen)}\n#tik-e,#tik-e-hp{display:none!important}\n.lead{')
 SISA = r'AksaraGayo|LutTawar|aksara\.terus\.in/gayo|Rasi Gayo|E140-E15F|kerawang|Kerawang'
